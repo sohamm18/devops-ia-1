@@ -1,0 +1,14 @@
+# .gitlab-ci.yml
+
+# This line specifies the Docker image to use for the job.
+# We need a Python image to execute our .py file.
+image: python:3.9-slim
+
+# We define a job. You can name it anything you like.
+# Let's call it 'run_python_script'.
+run_python_script:
+  # The 'script' section contains the commands to be executed.
+  script:
+    - echo "This is a shell command. The pipeline is starting..."
+    - python hello.py # This command executes our Python script.
+    - echo "The script has finished."
